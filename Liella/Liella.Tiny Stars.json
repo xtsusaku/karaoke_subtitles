@@ -1,0 +1,19 @@
+{
+    "name": "Tiny Stars",
+    "artists": [
+        "Kanon Shibuya (CV. Sayuri Date)",
+        "Tang Keke (CV. Liyuu)"
+    ],
+    "series": "Love Live! Superstar!!",
+    "video_path": {
+        "youtube": "https://www.youtube.com/watch?v=gmpCJnMfMR4"
+    },
+    "singer_ass": {
+        "Kanon": "./Liella.Tiny Stars.Kanon.ass",
+        "Keke": "./Liella.Tiny Stars.Keke.ass"
+    },
+    "license": "",
+    "language": [
+        "Japanese"
+    ]
+}
