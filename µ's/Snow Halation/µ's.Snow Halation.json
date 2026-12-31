@@ -1,0 +1,33 @@
+{
+    "name": "Snow Halation",
+    "artists": [
+        "Honoka Kousaka (CV. Emi Nitta)",
+        "Eli Ayase (CV. Yoshino Nanjo)",
+        "Kotori Minami (CV. Aya Uchida)",
+        "Umi Sonoda (CV. Suzuko Mimori)",
+        "Rin Hoshizora (CV. Riho Iida)",
+        "Maki Nishikino (CV. Pile)",
+        "Nozomi Tojo (CV. Aina Kusuda)",
+        "Hanayo Koizumi (CV. Yurika Kubo)",
+        "Nico Yazawa (CV. Sora Tokui)"
+    ],
+    "series": "Love Live! School idol project",
+    "video_path": {
+        "youtube": "https://www.youtube.com/watch?v=4ghwJsH_yCc"
+    },
+    "singer_ass": {
+        "Honoka": "./µ's.Snow Halation.Honoka.ass",
+        "Umi": "./µ's.Snow Halation.Umi.ass",
+        "Nozomi": "./µ's.Snow Halation.Nozomi.ass",
+        "Nico": "./µ's.Snow Halation.Nico.ass",
+        "Eli": "./µ's.Snow Halation.Eli.ass",
+        "Hanayo": "./µ's.Snow Halation.Hanayo.ass",
+        "Kotori": "./µ's.Snow Halation.Kotori.ass",
+        "Maki": "./µ's.Snow Halation.Maki.ass",
+        "Rin": "./µ's.Snow Halation.Rin.ass"
+    },
+    "license": "",
+    "language": [
+        "Japanese"
+    ]
+}
